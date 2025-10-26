@@ -1,0 +1,5 @@
+{
+  "name": "Copy of GitHub Profile Linker",
+  "description": "A sleek web application to search for a GitHub user and display their public profile information and recent repositories. Enter a username to instantly fetch and view their details.",
+  "requestFramePermissions": []
+}
